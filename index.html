@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3a0612">
+  <title>For my haroo 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --burgundy-dark:#3a0612; --burgundy-main:#6b0f24; --cream:#fff5f7; --gold:#f3d2c1; --card-bg:rgba(45,5,15,.88); }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:'Poppins',sans-serif; }
+    body { min-height:100vh; display:flex; justify-content:center; align-items:center; padding:20px; overflow-x:hidden; color:var(--cream); background:radial-gradient(circle at top,var(--burgundy-main),var(--burgundy-dark) 80%); }
+    .container { width:100%; max-width:480px; padding:32px 24px; text-align:center; background:var(--card-bg); border:1.5px solid rgba(255,192,203,.25); border-radius:28px; box-shadow:0 20px 50px rgba(0,0,0,.6); backdrop-filter:blur(12px); animation:fadeIn .8s ease; }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+    .from-tag { display:inline-block; margin-bottom:14px; padding:6px 16px; border-radius:50px; background:rgba(255,255,255,.1); color:var(--gold); font-size:.85rem; }
+    .sticker-box { width:140px; height:140px; display:grid; place-items:center; margin:0 auto 16px; overflow:hidden; border:2.5px solid rgba(255,255,255,.15); border-radius:22px; background:linear-gradient(145deg,#8b1e3f,#3a0612); box-shadow:0 10px 25px rgba(0,0,0,.4); font-size:5rem; }
+    .recipient { margin-bottom:12px; color:#ffb3c6; font-size:1.25rem; font-weight:600; }
+    .love-note { margin-bottom:20px; padding:14px 16px; border-left:3px solid #ff4d6d; border-radius:14px; background:rgba(255,255,255,.06); color:#ffe5ec; font-size:.92rem; line-height:1.6; text-align:left; }
+    .love-note p+p { margin-top:8px; }
+    h1.main-question,.step-title { font-family:'Playfair Display',serif; color:#fff; }
+    h1.main-question { margin-bottom:18px; font-size:2.4rem; line-height:1.15; text-shadow:0 4px 15px rgba(0,0,0,.4); }
+    .couple-photo { min-height:150px; display:grid; place-items:center; margin-bottom:24px; overflow:hidden; border:2px solid rgba(255,192,203,.3); border-radius:18px; background:radial-gradient(circle at 50% 65%,#a63d57,#481020 70%); box-shadow:0 10px 25px rgba(0,0,0,.45); font-size:4rem; }
+    .couple-photo span { padding:18px; }
+    .buttons { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:15px; margin-top:6px; }
+    button { border:0; border-radius:50px; cursor:pointer; font-weight:600; transition:all .25s ease; }
+    button:focus-visible,.option-card:focus-visible { outline:3px solid #ffd6e0; outline-offset:3px; }
+    #yesBtn { padding:14px 36px; background:linear-gradient(135deg,#ff4d6d,#c9184a); color:white; font-size:1.15rem; box-shadow:0 8px 20px rgba(255,77,109,.4); }
+    #noBtn { padding:14px 28px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.12); color:#ffd6e0; font-size:1rem; }
+    .hidden { display:none!important; }
+    .step-title { margin-bottom:10px; font-size:1.85rem; }
+    .step-sub { margin-bottom:22px; color:#ffd6e0; font-size:.95rem; }
+    .options-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:22px; }
+    .option-card { padding:18px 12px; border:2px solid rgba(255,255,255,.15); border-radius:18px; background:rgba(255,255,255,.08); cursor:pointer; transition:all .25s ease; }
+    .option-card.selected { border-color:#ff4d6d; background:rgba(255,77,109,.28); box-shadow:0 0 20px rgba(255,77,109,.35); }
+    .option-icon { display:block; margin-bottom:6px; font-size:2rem; }
+    .option-name { font-size:1.05rem; font-weight:600; }
+    .time-badge { margin-bottom:24px; padding:14px; border:1px dashed rgba(243,210,193,.5); border-radius:16px; background:rgba(243,210,193,.12); }
+    .time-badge span { display:block; color:var(--gold); font-size:.8rem; letter-spacing:1px; text-transform:uppercase; }
+    .time-badge strong { color:#fff; font-size:1.05rem; }
+    .action-btn { width:100%; padding:15px; background:linear-gradient(135deg,#ff4d6d,#c9184a); color:white; font-size:1.05rem; box-shadow:0 8px 20px rgba(255,77,109,.4); }
+    .copy-note { margin-top:12px; color:#ffb3c6; font-size:.8rem; }
+    @media (max-width:380px) { .container { padding:26px 18px; } h1.main-question { font-size:2rem; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section id="step1" aria-labelledby="main-question">
+      <div class="from-tag">From ilham 🐥</div>
+      <div class="sticker-box" role="img" aria-label="A cute bow">🎀</div>
+      <div class="recipient">Hey my haroo 🎀</div>
+      <div class="love-note">
+        <p>I don't know what to do. I'm in another country; it's impossible to send a gift, and I can't travel to you now.</p>
+        <p>I don't celebrate Christmas, but I would like to be with you in your celebration.</p>
+      </div>
+      <h1 class="main-question" id="main-question">Will you be my Valentine?</h1>
+      <div class="couple-photo" role="img" aria-label="A cozy tent date under the stars"><span>⛺️ 💕 ✨</span></div>
+      <div class="buttons">
+        <button id="yesBtn" type="button">Yes! 💖</button>
+        <button id="noBtn" type="button">No</button>
+      </div>
+    </section>
+    <section id="step2" class="hidden" aria-labelledby="step-title" aria-live="polite">
+      <div class="sticker-box" role="img" aria-label="Celebration">🥳</div>
+      <h2 class="step-title" id="step-title">Yaaay! Best decision ever 🎀</h2>
+      <p class="step-sub">Where should we hang out, my haroo?</p>
+      <div class="options-grid" role="group" aria-label="Choose a platform">
+        <div class="option-card selected" role="button" tabindex="0" aria-pressed="true" data-platform="Instagram"><span class="option-icon">📸</span><div class="option-name">Instagram</div></div>
+        <div class="option-card" role="button" tabindex="0" aria-pressed="false" data-platform="Discord"><span class="option-icon">🎧</span><div class="option-name">Discord</div></div>
+      </div>
+      <div class="time-badge"><span>Date &amp; Time</span><strong>📅 December 25th at 10:00 PM</strong></div>
+      <button class="action-btn" id="confirmBtn" type="button">Confirm &amp; Open ilham 🐥's Instagram</button>
+      <p class="copy-note" id="copyNote" role="status">Your answer is copied automatically — just paste it in DM ✨</p>
+    </section>
+  </main>
+  <script>
+    const instagramUsername = 'ilfk5';
+    const noPhrases = [
+      'Are you sure, my haroo? 🥺', 'Think again! 🐶', 'Really?! Look at the dog laughing 😂',
+      'Wrong button! Try the pink one 🎀', 'Ilham 🐥 will be sad...',
+      'Nice try, you can\'t say no! 💕', 'Okay last chance... click Yes! 💖'
+    ];
+    let noClickCount = 0;
+    let selectedPlatform = 'Instagram';
+
+    document.getElementById('yesBtn').addEventListener('click', () => {
+      document.getElementById('step1').classList.add('hidden');
+      document.getElementById('step2').classList.remove('hidden');
+    });
+
+    document.getElementById('noBtn').addEventListener('click', () => {
+      const noBtn = document.getElementById('noBtn');
+      const yesBtn = document.getElementById('yesBtn');
+      noBtn.textContent = noPhrases[noClickCount % noPhrases.length];
+      noClickCount++;
+      const currentSize = parseFloat(window.getComputedStyle(yesBtn).fontSize);
+      yesBtn.style.fontSize = `${Math.min(currentSize + 3, 48)}px`;
+    });
+
+    function selectPlatform(card) {
+      selectedPlatform = card.dataset.platform;
+      document.querySelectorAll('.option-card').forEach((option) => {
+        const selected = option === card;
+        option.classList.toggle('selected', selected);
+        option.setAttribute('aria-pressed', String(selected));
+      });
+      const destination = selectedPlatform === 'Instagram' ? `@${instagramUsername}` : 'Discord';
+      document.getElementById('confirmBtn').textContent = `Confirm & Open ${destination}`;
+    }
+
+    document.querySelectorAll('.option-card').forEach((card) => {
+      card.addEventListener('click', () => selectPlatform(card));
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          selectPlatform(card);
+        }
+      });
+    });
+
+    document.getElementById('confirmBtn').addEventListener('click', async () => {
+      const answer = `Yes! 💖 Let's celebrate together on ${selectedPlatform} on December 25th at 10:00 PM!`;
+      const note = document.getElementById('copyNote');
+      try {
+        await navigator.clipboard.writeText(answer);
+        note.textContent = 'Your answer is copied — paste it in DM ✨';
+      } catch (error) {
+        note.textContent = 'Copy unavailable here — you can still message me your answer ✨';
+      }
+      const url = selectedPlatform === 'Instagram'
+        ? `https://www.instagram.com/${instagramUsername}/`
+        : 'https://discord.com/app';
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
